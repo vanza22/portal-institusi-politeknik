@@ -7,6 +7,7 @@ use App\Models\News;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
+use RuntimeException;
 
 class NewsController extends Controller
 {
@@ -37,8 +38,13 @@ class NewsController extends Controller
         $validated['slug'] = $this->generateUniqueSlug($validated['title']);
 
         if ($request->hasFile('image')) {
-            $validated['image'] = $request->file('image')
-                ->store('news', 'public');
+            $imagePath = $request->file('image')->store('news', 's3');
+
+            if (!$imagePath) {
+                throw new RuntimeException('Gagal mengunggah gambar berita ke Supabase Storage.');
+            }
+
+            $validated['image'] = $imagePath;
         }
 
         News::create($validated);
@@ -81,16 +87,27 @@ class NewsController extends Controller
             (int) $news->id
         );
 
+        $oldImage = $news->image;
+
         if ($request->hasFile('image')) {
-            if ($news->image) {
-                Storage::disk('public')->delete($news->image);
+            $imagePath = $request->file('image')->store('news', 's3');
+
+            if (!$imagePath) {
+                throw new RuntimeException('Gagal mengunggah gambar berita ke Supabase Storage.');
             }
 
-            $validated['image'] = $request->file('image')
-                ->store('news', 'public');
+            $validated['image'] = $imagePath;
         }
 
         $news->update($validated);
+
+        if (
+            $request->hasFile('image') &&
+            $oldImage &&
+            $oldImage !== $news->image
+        ) {
+            Storage::disk('s3')->delete($oldImage);
+        }
 
         return redirect()
             ->route('admin.news.index')
@@ -100,12 +117,13 @@ class NewsController extends Controller
     public function destroy(string $id)
     {
         $news = News::findOrFail($id);
-
-        if ($news->image) {
-            Storage::disk('public')->delete($news->image);
-        }
+        $oldImage = $news->image;
 
         $news->delete();
+
+        if ($oldImage) {
+            Storage::disk('s3')->delete($oldImage);
+        }
 
         return redirect()
             ->route('admin.news.index')

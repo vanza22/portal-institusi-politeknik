@@ -8,6 +8,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
+use RuntimeException;
 
 class PartnerController extends Controller
 {
@@ -45,7 +46,13 @@ class PartnerController extends Controller
         }
 
         if ($request->hasFile('logo')) {
-            $validated['logo'] = $request->file('logo')->store('partners', 'public');
+            $logoPath = $request->file('logo')->store('partners', 's3');
+
+            if (!$logoPath) {
+                throw new RuntimeException('Gagal mengunggah logo mitra ke Supabase Storage.');
+            }
+
+            $validated['logo'] = $logoPath;
         }
 
         Partner::create($validated);
@@ -90,15 +97,27 @@ class PartnerController extends Controller
             $validated['slug'] = $originalSlug . '-' . $counter++;
         }
 
+        $oldLogo = $partner->logo;
+
         if ($request->hasFile('logo')) {
-            if ($partner->logo) {
-                Storage::disk('public')->delete($partner->logo);
+            $logoPath = $request->file('logo')->store('partners', 's3');
+
+            if (!$logoPath) {
+                throw new RuntimeException('Gagal mengunggah logo mitra ke Supabase Storage.');
             }
 
-            $validated['logo'] = $request->file('logo')->store('partners', 'public');
+            $validated['logo'] = $logoPath;
         }
 
         $partner->update($validated);
+
+        if (
+            $request->hasFile('logo') &&
+            $oldLogo &&
+            $oldLogo !== $partner->logo
+        ) {
+            Storage::disk('s3')->delete($oldLogo);
+        }
 
         return redirect()
             ->route('admin.partners.index')
@@ -114,11 +133,13 @@ class PartnerController extends Controller
             );
         }
 
-        if ($partner->logo) {
-            Storage::disk('public')->delete($partner->logo);
-        }
+        $oldLogo = $partner->logo;
 
         $partner->delete();
+
+        if ($oldLogo) {
+            Storage::disk('s3')->delete($oldLogo);
+        }
 
         return redirect()
             ->route('admin.partners.index')

@@ -16,7 +16,7 @@
             {{-- LOGO DAN NAMA INSTITUSI --}}
             <a href="{{ route('home') }}" class="flex items-center gap-3">
                 @if(!empty($institution?->logo))
-                    <img src="{{ asset('storage/' . $institution->logo) }}"
+                    <img src="{{ Storage::disk('s3')->url( $institution->logo) }}"
                          alt="Logo Institusi"
                          class="h-11 w-11 rounded-lg object-contain">
                 @else
@@ -198,7 +198,7 @@
                             <div class="flex min-h-36 flex-col items-center justify-center rounded-xl border border-stone-200 bg-stone-50 p-5 text-center transition hover:-translate-y-1 hover:shadow-md">
 
                                 @if($partner->logo)
-                                    <img src="{{ asset('storage/' . $partner->logo) }}"
+                                    <img src="{{ Storage::disk('s3')->url( $partner->logo) }}"
                                          alt="Logo {{ $partner->company_name }}"
                                          class="mb-3 h-14 max-w-full object-contain">
                                 @else
@@ -314,7 +314,7 @@
                             <article class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm">
 
                                 @if($item->image)
-                                    <img src="{{ asset('storage/' . $item->image) }}"
+                                    <img src="{{ Storage::disk('s3')->url( $item->image) }}"
                                          alt="{{ $item->title }}"
                                          class="h-52 w-full object-cover">
                                 @else
@@ -426,7 +426,7 @@
                             <article class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm">
 
                                 @if($program->image)
-                                    <img src="{{ asset('storage/' . $program->image) }}"
+                                    <img src="{{ Storage::disk('s3')->url( $program->image) }}"
                                          alt="{{ $program->name }}"
                                          class="h-48 w-full object-cover">
                                 @else
@@ -486,7 +486,7 @@
                             <article class="overflow-hidden rounded-xl border border-stone-200 bg-white shadow-sm">
 
                                 @if($facility->image)
-                                    <img src="{{ asset('storage/' . $facility->image) }}"
+                                    <img src="{{ Storage::disk('s3')->url( $facility->image) }}"
                                          alt="{{ $facility->name }}"
                                          class="h-64 w-full object-cover">
                                 @else

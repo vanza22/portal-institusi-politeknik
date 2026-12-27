@@ -26,7 +26,7 @@
         </div>
 
         @if ($news->image)
-            <img src="{{ asset('storage/' . $news->image) }}"
+            <img src="{{ Storage::disk('s3')->url( $news->image) }}"
                  alt="{{ $news->title }}"
                  class="max-h-96 w-full rounded-lg object-cover">
         @endif

@@ -67,7 +67,7 @@
         <input type="file" id="image" name="image" accept="image/*"
             class="mt-1 w-full rounded-lg border border-gray-300 p-2">
         @if (!empty($studyProgram?->image))
-            <img src="{{ asset('storage/' . $studyProgram->image) }}"
+            <img src="{{ Storage::disk('s3')->url( $studyProgram->image) }}"
                 alt="Gambar program studi" class="mt-3 h-32 rounded-lg object-cover">
         @endif
         @error('image') <p class="mt-1 text-sm text-red-600">{{ $message }}</p> @enderror

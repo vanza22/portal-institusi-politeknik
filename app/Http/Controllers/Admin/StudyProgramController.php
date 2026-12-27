@@ -8,6 +8,7 @@ use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
+use RuntimeException;
 
 class StudyProgramController extends Controller
 {
@@ -31,15 +32,20 @@ class StudyProgramController extends Controller
             'description' => ['nullable', 'string'],
             'accreditation' => ['nullable', 'string', 'max:100'],
             'duration' => ['nullable', 'string', 'max:100'],
-            'image' => ['nullable', 'image', 'max:2048'],
+            'image' => ['nullable', 'image', 'mimes:jpg,jpeg,png,webp', 'max:2048'],
             'status' => ['required', Rule::in(['active', 'inactive'])],
         ]);
 
         $validated['slug'] = $this->generateSlug($validated['name']);
 
         if ($request->hasFile('image')) {
-            $validated['image'] = $request->file('image')
-                ->store('study-programs', 'public');
+            $imagePath = $request->file('image')->store('study-programs', 's3');
+
+            if (!$imagePath) {
+                throw new RuntimeException('Gagal mengunggah gambar program studi ke Supabase Storage.');
+            }
+
+            $validated['image'] = $imagePath;
         }
 
         StudyProgram::create($validated);
@@ -67,7 +73,7 @@ class StudyProgramController extends Controller
             'description' => ['nullable', 'string'],
             'accreditation' => ['nullable', 'string', 'max:100'],
             'duration' => ['nullable', 'string', 'max:100'],
-            'image' => ['nullable', 'image', 'max:2048'],
+            'image' => ['nullable', 'image', 'mimes:jpg,jpeg,png,webp', 'max:2048'],
             'status' => ['required', Rule::in(['active', 'inactive'])],
         ]);
 
@@ -76,16 +82,27 @@ class StudyProgramController extends Controller
             $studyProgram->id
         );
 
+        $oldImage = $studyProgram->image;
+
         if ($request->hasFile('image')) {
-            if ($studyProgram->image) {
-                Storage::disk('public')->delete($studyProgram->image);
+            $imagePath = $request->file('image')->store('study-programs', 's3');
+
+            if (!$imagePath) {
+                throw new RuntimeException('Gagal mengunggah gambar program studi ke Supabase Storage.');
             }
 
-            $validated['image'] = $request->file('image')
-                ->store('study-programs', 'public');
+            $validated['image'] = $imagePath;
         }
 
         $studyProgram->update($validated);
+
+        if (
+            $request->hasFile('image') &&
+            $oldImage &&
+            $oldImage !== $studyProgram->image
+        ) {
+            Storage::disk('s3')->delete($oldImage);
+        }
 
         return redirect()
             ->route('admin.study-programs.index')
@@ -94,11 +111,13 @@ class StudyProgramController extends Controller
 
     public function destroy(StudyProgram $studyProgram)
     {
-        if ($studyProgram->image) {
-            Storage::disk('public')->delete($studyProgram->image);
-        }
+        $oldImage = $studyProgram->image;
 
         $studyProgram->delete();
+
+        if ($oldImage) {
+            Storage::disk('s3')->delete($oldImage);
+        }
 
         return redirect()
             ->route('admin.study-programs.index')

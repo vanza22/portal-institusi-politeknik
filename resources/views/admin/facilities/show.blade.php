@@ -31,7 +31,7 @@
     <div class="overflow-hidden rounded-xl border border-gray-200 bg-white shadow-sm">
 
         @if ($facility->image)
-            <img src="{{ asset('storage/' . $facility->image) }}"
+            <img src="{{ Storage::disk('s3')->url( $facility->image) }}"
                 alt="{{ $facility->name }}"
                 class="h-64 w-full object-cover">
         @else

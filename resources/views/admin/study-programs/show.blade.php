@@ -19,7 +19,7 @@
 
     <div class="space-y-5 rounded-xl border border-gray-200 bg-white p-6 shadow-sm">
         @if ($studyProgram->image)
-            <img src="{{ asset('storage/' . $studyProgram->image) }}"
+            <img src="{{ Storage::disk('s3')->url( $studyProgram->image) }}"
                 alt="{{ $studyProgram->name }}"
                 class="h-56 w-full rounded-lg object-cover">
         @endif

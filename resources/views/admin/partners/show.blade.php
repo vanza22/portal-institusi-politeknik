@@ -25,7 +25,7 @@
 
         @if ($partner->logo)
             <div class="mb-6">
-                <img src="{{ asset('storage/' . $partner->logo) }}"
+                <img src="{{ Storage::disk('s3')->url( $partner->logo) }}"
                      alt="Logo {{ $partner->company_name }}"
                      class="w-24 h-24 object-contain rounded-lg border p-2">
             </div>

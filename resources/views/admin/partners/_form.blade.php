@@ -93,7 +93,7 @@
 
         @if (!empty($partner?->logo))
             <img
-                src="{{ asset('storage/' . $partner->logo) }}"
+                src="{{ Storage::disk('s3')->url( $partner->logo) }}"
                 alt="Logo perusahaan"
                 class="w-20 h-20 object-contain mb-3"
             >

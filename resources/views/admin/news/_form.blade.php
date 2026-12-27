@@ -39,7 +39,7 @@
             class="w-full rounded-lg border border-stone-300 px-4 py-2.5">
         <p class="mt-1 text-xs text-stone-500">Format JPG, PNG, atau WEBP. Maksimal 2 MB.</p>
         @if (isset($news) && $news->image)
-            <img src="{{ asset('storage/' . $news->image) }}" alt="Gambar berita saat ini" class="mt-3 h-32 rounded-lg object-cover">
+            <img src="{{ Storage::disk('s3')->url( $news->image) }}" alt="Gambar berita saat ini" class="mt-3 h-32 rounded-lg object-cover">
         @endif
         @error('image') <p class="mt-1 text-sm text-red-600">{{ $message }}</p> @enderror
     </div>

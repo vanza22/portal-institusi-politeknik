@@ -41,7 +41,7 @@
             class="mt-1 w-full rounded-lg border border-gray-300 p-2">
 
         @if (!empty($facility?->image))
-            <img src="{{ asset('storage/' . $facility->image) }}"
+            <img src="{{ Storage::disk('s3')->url( $facility->image) }}"
                 alt="Foto fasilitas"
                 class="mt-3 h-40 rounded-lg object-cover">
         @endif

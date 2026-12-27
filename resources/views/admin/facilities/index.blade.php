@@ -48,7 +48,7 @@
 
                             <td class="px-5 py-4">
                                 @if ($facility->image)
-                                    <img src="{{ asset('storage/' . $facility->image) }}"
+                                    <img src="{{ Storage::disk('s3')->url( $facility->image) }}"
                                         alt="{{ $facility->name }}"
                                         class="h-14 w-20 rounded-lg object-cover">
                                 @else
