@@ -1,0 +1,1 @@
+// Entry point JavaScript Portal Politeknik.

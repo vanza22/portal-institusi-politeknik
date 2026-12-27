@@ -1,0 +1,375 @@
+{
+  "tokens": {
+    "spacing": [
+      {
+        "id": "gutter-lg",
+        "name": "gutter-lg",
+        "value": "24px"
+      },
+      {
+        "value": "16px",
+        "name": "gutter-md",
+        "id": "gutter-md"
+      },
+      {
+        "value": "8px",
+        "id": "gutter-sm",
+        "name": "gutter-sm"
+      },
+      {
+        "id": "gutter-xl",
+        "name": "gutter-xl",
+        "value": "32px"
+      },
+      {
+        "value": "4px",
+        "id": "gutter-xs",
+        "name": "gutter-xs"
+      },
+      {
+        "value": "24px",
+        "name": "page-margin",
+        "id": "page-margin"
+      },
+      {
+        "value": "64px",
+        "id": "section",
+        "name": "section"
+      },
+      {
+        "name": "section-mobile",
+        "id": "section-mobile",
+        "value": "40px"
+      }
+    ],
+    "radius": [
+      {
+        "value": "8px",
+        "name": "DEFAULT",
+        "id": "DEFAULT"
+      },
+      {
+        "name": "full",
+        "value": "9999px",
+        "id": "full"
+      },
+      {
+        "id": "lg",
+        "name": "lg",
+        "value": "8px"
+      },
+      {
+        "value": "4px",
+        "name": "sm",
+        "id": "sm"
+      },
+      {
+        "value": "12px",
+        "id": "xl",
+        "name": "xl"
+      }
+    ],
+    "surface": {
+      "dark": {
+        "onSurface": "#57534E",
+        "surface": "#F5F5F4",
+        "outline": "#D6D3D1",
+        "background": "#FFFFFF",
+        "foreground": "#1C1917"
+      },
+      "light": {
+        "foreground": "#1C1917",
+        "onSurface": "#57534E",
+        "surface": "#F5F5F4",
+        "outline": "#D6D3D1",
+        "background": "#FFFFFF"
+      }
+    },
+    "colors": [
+      {
+        "name": "Background",
+        "foreground": "#1C1917",
+        "id": "background",
+        "value": "#FAFAF9",
+        "role": "background"
+      },
+      {
+        "role": "error",
+        "foreground": "#FFFFFF",
+        "value": "#B91C1C",
+        "id": "error",
+        "name": "Error"
+      },
+      {
+        "role": "error-container",
+        "name": "Error Container",
+        "foreground": "#690005",
+        "id": "error-container",
+        "value": "#FFEDEA"
+      },
+      {
+        "value": "#E7E5E4",
+        "id": "outline",
+        "role": "outline",
+        "name": "Outline"
+      },
+      {
+        "value": "#D6D3D1",
+        "name": "Outline Variant",
+        "role": "outline-variant",
+        "id": "outline-variant"
+      },
+      {
+        "id": "primary",
+        "value": "#7F1D1D",
+        "role": "primary",
+        "name": "Primary",
+        "foreground": "#FFFFFF"
+      },
+      {
+        "value": "#FFEDEB",
+        "role": "primary-container",
+        "foreground": "#65080D",
+        "id": "primary-container",
+        "name": "Primary Container"
+      },
+      {
+        "role": "primary-hover",
+        "name": "Primary Hover",
+        "id": "primary-hover",
+        "value": "#65080D"
+      },
+      {
+        "role": "secondary",
+        "value": "#CA8A04",
+        "foreground": "#1C1917",
+        "id": "secondary",
+        "name": "Secondary"
+      },
+      {
+        "role": "secondary-container",
+        "id": "secondary-container",
+        "foreground": "#442C00",
+        "value": "#FFEEDB",
+        "name": "Secondary Container"
+      },
+      {
+        "role": "secondary-hover",
+        "name": "Secondary Hover",
+        "id": "secondary-hover",
+        "value": "#A16D00"
+      },
+      {
+        "name": "Status Closed",
+        "id": "status-closed",
+        "foreground": "#FFFFFF",
+        "value": "#6B7280",
+        "role": "status-closed"
+      },
+      {
+        "value": "#F3F4F6",
+        "role": "status-closed-container",
+        "id": "status-closed-container",
+        "name": "Status Closed Container",
+        "foreground": "#2A313D"
+      },
+      {
+        "id": "status-open",
+        "role": "status-open",
+        "name": "Status Open",
+        "value": "#15803D",
+        "foreground": "#FFFFFF"
+      },
+      {
+        "role": "status-open-container",
+        "foreground": "#003916",
+        "value": "#DCFCE7",
+        "name": "Status Open Container",
+        "id": "status-open-container"
+      },
+      {
+        "id": "surface",
+        "name": "Surface",
+        "role": "surface",
+        "foreground": "#1C1917",
+        "value": "#FFFFFF"
+      },
+      {
+        "name": "Surface Container",
+        "value": "#F5F5F4",
+        "role": "surface-container",
+        "id": "surface-container"
+      },
+      {
+        "value": "#FAFAF9",
+        "role": "surface-container-low",
+        "id": "surface-container-low",
+        "name": "Surface Container Low"
+      }
+    ],
+    "type": [
+      {
+        "id": "body-lg",
+        "weight": 400,
+        "size": "16px",
+        "lineHeight": "26px",
+        "name": "Body LG",
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "size": "14px",
+        "family": "Plus Jakarta Sans",
+        "name": "Body MD",
+        "id": "body-md",
+        "lineHeight": "22px",
+        "weight": 400
+      },
+      {
+        "lineHeight": "54px",
+        "weight": 700,
+        "id": "display-lg",
+        "name": "Display LG",
+        "size": "44px",
+        "family": "Plus Jakarta Sans",
+        "letterSpacing": "-0.5px"
+      },
+      {
+        "id": "headline-lg",
+        "name": "Headline LG",
+        "family": "Plus Jakarta Sans",
+        "weight": 600,
+        "lineHeight": "34px",
+        "letterSpacing": "-0.25px",
+        "size": "26px"
+      },
+      {
+        "weight": 600,
+        "id": "headline-md",
+        "lineHeight": "30px",
+        "name": "Headline MD",
+        "size": "22px",
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "name": "Label LG",
+        "id": "label-lg",
+        "size": "14px",
+        "lineHeight": "20px",
+        "weight": 600,
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "id": "label-md",
+        "lineHeight": "18px",
+        "weight": 500,
+        "family": "Plus Jakarta Sans",
+        "size": "13px",
+        "name": "Label MD"
+      },
+      {
+        "lineHeight": "16px",
+        "weight": 600,
+        "size": "12px",
+        "id": "label-sm",
+        "name": "Label SM",
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "size": "18px",
+        "weight": 600,
+        "lineHeight": "26px",
+        "name": "Title MD",
+        "id": "title-md",
+        "family": "Plus Jakarta Sans"
+      },
+      {
+        "size": "16px",
+        "weight": 600,
+        "lineHeight": "24px",
+        "name": "Title SM",
+        "family": "Plus Jakarta Sans",
+        "id": "title-sm"
+      }
+    ]
+  },
+  "designMd": "---\nname: \"Portal Institusi Politeknik — Design System\"\ndescription: \"Sistem desain institusi pendidikan tinggi vokasi yang modern, profesional, dan terstruktur dengan identitas Deep Maroon dan Muted Gold.\"\n---\n\n## Overview\n\nDesign system ini dirancang untuk **Portal Institusi Politeknik** yang mencakup halaman publik bagi calon mahasiswa, mahasiswa, dan mitra industri, serta portal admin untuk pengelolaan konten dan modul magang. Gaya visualnya mengusung pendekatan **Corporate / Modern** yang bersih, terpercaya, dan informatif—mengutamakan keterbacaan tinggi, hierarki informasi yang jelas, serta ruang putih yang lega tanpa elemen dekoratif berlebihan.\n\n- **Target Pengguna:** Pengunjung publik (calon mahasiswa, orang tua, mitra industri, masyarakat umum) serta pengelola internal (Admin dan Editor).\n- **Bahasa Visual:** Formal namun ramah, terstruktur dengan grid rapi, permukaan putih bersih di atas latar hangat `#FAFAF9`, serta identitas institusi Deep Maroon yang dipertegas oleh aksen Muted Gold.\n\n## Colors\n\nPalet warna berpusat pada **Deep Maroon** (`#7F1D1D`) sebagai identitas utama institusi untuk header, footer, dan navigasi aktif, dipadukan dengan **Muted Gold** (`#CA8A04`) untuk tombol CTA utama, highlight, dan penanda aktif. Seluruh permukaan menggunakan putih bersih (`#FFFFFF`) di atas latar hangat (`#FAFAF9`) dengan border halus (`#E7E5E4`) dan teks kontras tinggi (`#1C1917`).\n\n- **Primary (`#7F1D1D`):** Identitas institusi pada navbar, footer, header admin, dan tombol sekunder berpenekanan tinggi.\n- **Secondary (`#CA8A04`):** Aksen Muted Gold untuk CTA utama (seperti \"Lihat Lowongan Magang\"), badge unggulan, dan indikator aktif sidebar admin. Menggunakan teks gelap (`#1C1917`) di atas gold agar memenuhi standar kontras WCAG AA.\n- **Status Semantik:** Hijau (`#15803D`) khusus untuk status lowongan **Buka**, abu-abu (`#6B7280`) untuk status **Ditutup**, dan merah (`#B91C1C`) khusus untuk validasi error dan aksi hapus.\n\n```yaml\ncolors:\n  primary: \"#7F1D1D\"\n  on-primary: \"#FFFFFF\"\n  primary-hover: \"#65080D\"\n  primary-container: \"#FFEDEB\"\n  on-primary-container: \"#65080D\"\n  secondary: \"#CA8A04\"\n  on-secondary: \"#1C1917\"\n  secondary-hover: \"#A16D00\"\n  secondary-container: \"#FFEEDB\"\n  on-secondary-container: \"#442C00\"\n  background: \"#FAFAF9\"\n  on-background: \"#1C1917\"\n  surface: \"#FFFFFF\"\n  on-surface: \"#1C1917\"\n  surface-container-low: \"#FAFAF9\"\n  surface-container: \"#F5F5F4\"\n  on-surface-variant: \"#57534E\"\n  outline: \"#E7E5E4\"\n  outline-variant: \"#D6D3D1\"\n  status-open: \"#15803D\"\n  on-status-open: \"#FFFFFF\"\n  status-open-container: \"#DCFCE7\"\n  on-status-open-container: \"#003916\"\n  status-closed: \"#6B7280\"\n  on-status-closed: \"#FFFFFF\"\n  status-closed-container: \"#F3F4F6\"\n  on-status-closed-container: \"#2A313D\"\n  error: \"#B91C1C\"\n  on-error: \"#FFFFFF\"\n  error-container: \"#FFEDEA\"\n  on-error-container: \"#690005\"\n```\n\n## Typography\n\nSeluruh antarmuka menggunakan **Plus Jakarta Sans** untuk menjaga kesatuan karakter yang modern, geometris, dan sangat mudah dibaca pada desktop maupun mobile. Angka pada kuota, tanggal, dan statistik menggunakan `tabular-nums` agar sejajar rapi dalam kartu maupun tabel admin.\n\n```yaml\ntypography:\n  display-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 44px\n    fontWeight: 700\n    lineHeight: 54px\n    letterSpacing: -0.5px\n  display-lg-mobile:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 28px\n    fontWeight: 700\n    lineHeight: 36px\n    letterSpacing: -0.25px\n  headline-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 26px\n    fontWeight: 600\n    lineHeight: 34px\n    letterSpacing: -0.25px\n  headline-md:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 22px\n    fontWeight: 600\n    lineHeight: 30px\n  title-md:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 18px\n    fontWeight: 600\n    lineHeight: 26px\n  title-sm:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 16px\n    fontWeight: 600\n    lineHeight: 24px\n  body-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 16px\n    fontWeight: 400\n    lineHeight: 26px\n  body-md:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 14px\n    fontWeight: 400\n    lineHeight: 22px\n  label-lg:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 14px\n    fontWeight: 600\n    lineHeight: 20px\n  label-md:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 13px\n    fontWeight: 500\n    lineHeight: 18px\n  label-sm:\n    fontFamily: \"Plus Jakarta Sans\"\n    fontSize: 12px\n    fontWeight: 600\n    lineHeight: 16px\n```\n\n## Layout & Spacing\n\nTata letak publik menggunakan container terpusat dengan lebar maksimal **1280px** dan padding horizontal responsif (`16px` pada mobile, `24px` pada tablet/desktop). Grid kartu menggunakan 3–4 kolom pada desktop (1366px), 2 kolom pada tablet, dan 1 kolom pada mobile (360px). Portal admin menggunakan satu layout konsisten dengan sidebar kiri tetap (`260px` pada desktop, drawer geser pada mobile) dan area konten utama yang responsif.\n\n```yaml\nspacing:\n  gutter-xs: 4px\n  gutter-sm: 8px\n  gutter-md: 16px\n  gutter-lg: 24px\n  gutter-xl: 32px\n  section: 64px\n  section-mobile: 40px\n  page-margin: 24px\n```\n\n## Elevation & Depth\n\nHierarki visual dibangun melalui kontras permukaan (`#FFFFFF` di atas `#FAFAF9`), garis tepi tipis `1px` (`#E7E5E4`), dan bayangan halus (`shadow-sm`). Tidak menggunakan efek kaca buram (*glassmorphism*) atau bayangan tebal agar antarmuka terasa ringan, cepat dipindai, dan cocok diimplementasikan langsung dengan Tailwind CSS standar.\n\n## Shapes\n\nSudut membulat diterapkan secara konsisten untuk membedakan hierarki wadah dan elemen interaktif:\n- **Kartu & Panel (`xl`: `12px` / `rounded-xl`):** Kartu berita, kartu mitra, kartu lowongan magang, kartu statistik admin, dan panel form.\n- **Tombol & Input (`lg`: `8px` / `rounded-lg`):** Seluruh tombol aksi, kolom pencarian, dropdown filter, dan input form.\n- **Badge Status (`full`: `9999px` / `rounded-full`):** Penanda status Buka/Ditutup dan role pengguna.\n\n```yaml\nrounded:\n  sm: 4px\n  DEFAULT: 8px\n  lg: 8px\n  xl: 12px\n  full: 9999px\n```\n\n## Motion & Micro-interaction\n\nAnimasi bersifat fungsional dan cepat untuk umpan balik interaksi (hover tombol, fokus input, buka/tutup drawer mobile) tanpa animasi dekoratif yang mengganggu pembacaan konten akademik.\n\n```yaml\nmotion:\n  state-change:\n    duration: 150ms\n    delay: 0ms\n    timingFunction: ease-out\n  surface-enter:\n    duration: 220ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.2, 0, 0, 1)\n  surface-exit:\n    duration: 150ms\n    delay: 0ms\n    timingFunction: cubic-bezier(0.3, 0, 1, 1)\n```\n\n## Voice & Content Strategy\n\n- **Nada Bahasa:** Bahasa Indonesia baku yang profesional, informatif, dan lugas. Menghindari kata-kata promosi berlebihan.\n- **Kapitalisasi:** Title Case untuk judul halaman, nama menu navigasi, dan tombol aksi utama; Sentence case untuk deskripsi, paragraf, dan pesan status.\n- **Label Aksi:** Menggunakan frasa kerja yang jelas (*\"Lihat Lowongan Magang\"*, *\"Lihat Detail Mitra\"*, *\"Simpan Perubahan\"*).\n- **Format Data:** Tanggal menggunakan format Indonesia yang konsisten (misal `15 Jan 2027`), kuota menggunakan format `N Kuota` atau `N Peserta`, dan data mitra menggunakan nama perusahaan ilustratif tanpa klaim kerja sama resmi.\n\n## Components\n\nComponent implementations live as individual HTML sticker sheet files in\n`components/`. Each file contains the canonical, styled HTML components with\n`<!-- COMPONENT: name -->` comment markers. Read each file before use.\n\n- **Badge** → `@components/badge.html` — `badge-numeric`, `badge-dot`\n- **Button** → `@components/button.html` — `button-primary`, `button-icon`, `button-with-icon`\n- **Card** → `@components/card.html` — `card-elevated`, `card-action`, `card-interactive`, `card-interactive-2`\n- **Input Field** → `@components/input-field.html` — `input-field-text`, `input-field-icon`\n",
+  "source": "harness",
+  "components": [
+    {
+      "name": "Badge",
+      "category": "Feedback",
+      "variants": [
+        {
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: badge-status-open -->\n      <span\n        data-component-id=\"badge-status-open\"\n        data-component-type=\"badge\"\n        data-component-variant=\"status\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-status-open-container text-on-status-open-container\"\n      >\n        <span class=\"w-1.5 h-1.5 rounded-full bg-status-open\" aria-hidden=\"true\"></span>\n        <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm\">Buka</span>\n      </span>\n\n      <!-- COMPONENT: badge-status-closed -->\n      <span\n        data-component-id=\"badge-status-closed\"\n        data-component-type=\"badge\"\n        data-component-variant=\"status\"\n        role=\"status\"\n        class=\"inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-status-closed-container text-on-status-closed-container\"\n      >\n        <span class=\"w-1.5 h-1.5 rounded-full bg-status-closed\" aria-hidden=\"true\"></span>\n        <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm\">Ditutup</span>\n      </span>\n\n      <!-- COMPONENT: badge-role-admin -->\n      <span\n        data-component-id=\"badge-role-admin\"\n        data-component-type=\"badge\"\n        data-component-variant=\"status\"\n        role=\"status\"\n        class=\"inline-flex items-center px-3 py-1 rounded-full bg-secondary text-on-secondary\"\n      >\n        <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm\">Admin</span>\n      </span>\n\n      <!-- COMPONENT: badge-role-editor -->\n      <span\n        data-component-id=\"badge-role-editor\"\n        data-component-type=\"badge\"\n        data-component-variant=\"status\"\n        role=\"status\"\n        class=\"inline-flex items-center px-3 py-1 rounded-full bg-primary-container text-on-primary-container\"\n      >\n        <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm\">Editor</span>\n      </span>\n\n      <!-- COMPONENT: badge-numeric -->\n      <span\n        data-component-id=\"badge-numeric\"\n        data-component-type=\"badge\"\n        data-component-variant=\"numeric\"\n        role=\"status\"\n        class=\"inline-flex items-center justify-center min-w-[24px] h-6 px-2 rounded-full bg-primary text-on-primary tabular-nums\"\n      >\n        <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm\">4</span>\n      </span>\n\n      <!-- COMPONENT: badge-dot -->\n      <span\n        data-component-id=\"badge-dot\"\n        data-component-type=\"badge\"\n        data-component-variant=\"dot\"\n        role=\"status\"\n        aria-label=\"Aktivitas baru\"\n        class=\"w-2.5 h-2.5 rounded-full bg-status-open inline-block\"\n      ></span>\n    </div>",
+          "name": "Status Lowongan &amp; Role"
+        }
+      ],
+      "filePath": "components/badge.html",
+      "id": "badge"
+    },
+    {
+      "id": "button",
+      "category": "Actions",
+      "filePath": "components/button.html",
+      "variants": [
+        {
+          "name": "Primary (Gold CTA &amp; Maroon Brand)",
+          "html": "<div class=\"flex flex-wrap items-center gap-6\">\n      <div class=\"flex flex-col items-start gap-2\">\n        <span class=\"text-label-sm text-on-surface-variant\">CTA Gold (Default)</span>\n        <!-- COMPONENT: button-primary -->\n        <button\n          data-component-id=\"button-primary\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-secondary focus-visible:ring-offset-2 transition-colors duration-state-change shadow-sm cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed\"\n        >\n          <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Lihat Lowongan Magang</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-2\">\n        <span class=\"text-label-sm text-on-surface-variant\">Brand Maroon</span>\n        <!-- COMPONENT: button-secondary -->\n        <button\n          data-component-id=\"button-secondary\"\n          data-component-type=\"button\"\n          data-component-variant=\"secondary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change shadow-sm cursor-pointer disabled:opacity-50 disabled:cursor-not-allowed\"\n        >\n          <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Lihat Detail Mitra</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-2\">\n        <span class=\"text-label-sm text-on-surface-variant\">Outline</span>\n        <!-- COMPONENT: button-tertiary -->\n        <button\n          data-component-id=\"button-tertiary\"\n          data-component-type=\"button\"\n          data-component-variant=\"tertiary\"\n          type=\"button\"\n          class=\"inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-surface text-on-surface border border-outline-variant hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change shadow-sm cursor-pointer\"\n        >\n          <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Lihat Semua Mitra</span>\n        </button>\n      </div>\n\n      <div class=\"flex flex-col items-start gap-2\">\n        <span class=\"text-label-sm text-on-surface-variant\">Disabled</span>\n        <!-- COMPONENT: button-primary-disabled -->\n        <button\n          data-component-id=\"button-primary-disabled\"\n          data-component-type=\"button\"\n          data-component-variant=\"primary\"\n          type=\"button\"\n          disabled\n          class=\"inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg bg-secondary text-on-secondary opacity-50 cursor-not-allowed shadow-sm\"\n        >\n          <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Lowongan Ditutup</span>\n        </button>\n      </div>\n    </div>"
+        },
+        {
+          "name": "Icon",
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: button-icon -->\n      <button\n        data-component-id=\"button-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"icon\"\n        type=\"button\"\n        aria-label=\"Tutup panel\"\n        class=\"inline-flex items-center justify-center w-10 h-10 rounded-lg bg-surface text-on-surface border border-outline hover:bg-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary transition-colors duration-state-change cursor-pointer\"\n      >\n        <span class=\"material-symbols-outlined text-[20px]\">close</span>\n      </button>\n    </div>"
+        },
+        {
+          "name": "With Icon &amp; Destructive",
+          "html": "<div class=\"flex flex-wrap items-center gap-4\">\n      <!-- COMPONENT: button-with-icon -->\n      <button\n        data-component-id=\"button-with-icon\"\n        data-component-type=\"button\"\n        data-component-variant=\"with-icon\"\n        type=\"button\"\n        class=\"inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary text-on-primary hover:bg-primary-hover focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-primary focus-visible:ring-offset-2 transition-colors duration-state-change shadow-sm cursor-pointer\"\n      >\n        <span class=\"material-symbols-outlined text-[18px]\" aria-hidden=\"true\">add</span>\n        <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Tambah Data</span>\n      </button>\n\n      <!-- COMPONENT: button-destructive -->\n      <button\n        data-component-id=\"button-destructive\"\n        data-component-type=\"button\"\n        data-component-variant=\"destructive\"\n        type=\"button\"\n        class=\"inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-error text-on-error hover:opacity-90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-error focus-visible:ring-offset-2 transition-colors duration-state-change shadow-sm cursor-pointer\"\n      >\n        <span class=\"material-symbols-outlined text-[18px]\" aria-hidden=\"true\">delete</span>\n        <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Hapus</span>\n      </button>\n    </div>"
+        }
+      ],
+      "name": "Button"
+    },
+    {
+      "filePath": "components/card.html",
+      "name": "Card",
+      "category": "Containment",
+      "variants": [
+        {
+          "name": "Elevated (Info &amp; Statistik)",
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-elevated -->\n      <article\n        data-component-id=\"card-elevated\"\n        data-component-type=\"card\"\n        data-component-variant=\"elevated\"\n        class=\"bg-surface border border-outline rounded-xl p-6 shadow-sm flex flex-col gap-3\"\n      >\n        <header class=\"flex items-start justify-between gap-3\">\n          <div>\n            <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-on-surface\">Mitra Industri Aktif</h3>\n            <p data-design-text-token=\"body-md\" class=\"font-body text-body-md text-on-surface-variant\">Perusahaan manufaktur &amp; teknologi</p>\n          </div>\n          <span class=\"w-10 h-10 rounded-lg bg-primary-container text-on-primary-container inline-flex items-center justify-center shrink-0\">\n            <span class=\"material-symbols-outlined text-[20px]\">apartment</span>\n          </span>\n        </header>\n        <div>\n          <p data-design-text-token=\"display-lg-mobile\" class=\"font-display text-display-lg-mobile text-on-surface tabular-nums\">24</p>\n        </div>\n      </article>\n    </div>"
+        },
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-action -->\n      <article\n        data-component-id=\"card-action\"\n        data-component-type=\"card\"\n        data-component-variant=\"action\"\n        class=\"bg-surface border border-outline rounded-xl p-6 shadow-sm flex flex-col justify-between gap-5 h-full\"\n      >\n        <div class=\"flex flex-col gap-4\">\n          <header class=\"flex items-start justify-between gap-3\">\n            <div class=\"flex flex-col gap-1\">\n              <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-on-surface\">Junior Backend Developer Intern</h3>\n              <p data-design-text-token=\"body-md\" class=\"font-body text-body-md text-on-surface-variant\">PT Nusantara Teknologi Rekayasa</p>\n            </div>\n            <span class=\"inline-flex items-center px-2.5 py-1 rounded-full bg-status-open-container text-on-status-open-container shrink-0\">\n              <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm\">Buka</span>\n            </span>\n          </header>\n          <div class=\"flex flex-col gap-2 text-on-surface-variant\">\n            <div class=\"flex items-center gap-2\">\n              <span class=\"material-symbols-outlined text-[18px]\">location_on</span>\n              <span data-design-text-token=\"body-md\" class=\"font-body text-body-md\">Kota Bandung, Jawa Barat</span>\n            </div>\n            <div class=\"flex items-center gap-2\">\n              <span class=\"material-symbols-outlined text-[18px]\">group</span>\n              <span data-design-text-token=\"body-md\" class=\"font-body text-body-md tabular-nums\">Kuota: 6 Mahasiswa</span>\n            </div>\n            <div class=\"flex items-center gap-2\">\n              <span class=\"material-symbols-outlined text-[18px]\">calendar_today</span>\n              <span data-design-text-token=\"body-md\" class=\"font-body text-body-md tabular-nums\">Batas: 28 Feb 2027</span>\n            </div>\n          </div>\n        </div>\n        <footer class=\"pt-4 border-t border-outline\">\n          <a href=\"#\" class=\"w-full inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-primary text-on-primary hover:bg-primary-hover transition-colors duration-state-change\">\n            <span data-design-text-token=\"label-lg\" class=\"font-label text-label-lg\">Lihat Detail</span>\n          </a>\n        </footer>\n      </article>\n    </div>",
+          "name": "Action (Kartu Lowongan &amp; Mitra)"
+        },
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: card-interactive -->\n      <a\n        href=\"#\"\n        data-component-id=\"card-interactive\"\n        data-component-type=\"card\"\n        data-component-variant=\"interactive\"\n        class=\"group bg-surface border border-outline rounded-xl overflow-hidden shadow-sm hover:border-outline-variant transition-colors duration-state-change flex flex-col h-full\"\n      >\n        <div class=\"h-44 bg-surface-container flex items-center justify-center text-on-surface-variant\">\n          <span class=\"material-symbols-outlined text-[40px]\">image</span>\n        </div>\n        <div class=\"p-5 flex flex-col gap-2\">\n          <span data-design-text-token=\"label-sm\" class=\"font-label text-label-sm text-on-surface-variant tabular-nums\">12 Des 2026</span>\n          <h3 data-design-text-token=\"title-md\" class=\"font-title text-title-md text-on-surface group-hover:text-primary transition-colors duration-state-change\">Politeknik Gelar Uji Kompetensi Vokasi Nasional</h3>\n        </div>\n      </a>\n    </div>",
+          "name": "Interactive (Kartu Berita &amp; Tautan)"
+        }
+      ],
+      "id": "card"
+    },
+    {
+      "id": "input-field",
+      "filePath": "components/input-field.html",
+      "name": "Input Field",
+      "variants": [
+        {
+          "name": "Text Input &amp; Error State",
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: input-field-text -->\n      <label data-component-id=\"input-field-text\" data-component-type=\"input-field\" data-component-variant=\"text\" class=\"flex flex-col gap-1.5\">\n        <span data-design-text-token=\"label-md\" class=\"font-label text-label-md text-on-surface\">Nama Perusahaan</span>\n        <input\n          type=\"text\"\n          placeholder=\"Contoh: PT Karya Manufaktur Indonesia\"\n          aria-describedby=\"input-field-text-1-hint\"\n          class=\"w-full rounded-lg border border-outline-variant bg-surface px-3.5 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-colors duration-state-change\"\n        >\n        <span id=\"input-field-text-1-hint\" data-design-text-token=\"body-md\" class=\"font-body text-body-md text-on-surface-variant\">Masukkan nama resmi perusahaan mitra.</span>\n      </label>\n\n      <!-- COMPONENT: input-field-error -->\n      <label data-component-id=\"input-field-error\" data-component-type=\"input-field\" data-component-variant=\"text\" class=\"flex flex-col gap-1.5\">\n        <span data-design-text-token=\"label-md\" class=\"font-label text-label-md text-on-surface\">Alamat Website</span>\n        <input\n          type=\"url\"\n          value=\"htp://tidak-valid\"\n          aria-invalid=\"true\"\n          aria-describedby=\"input-field-error-msg\"\n          class=\"w-full rounded-lg border border-error bg-surface px-3.5 py-2.5 text-body-md text-on-surface focus:border-error focus:ring-2 focus:ring-error/20 focus:outline-none\"\n        >\n        <span id=\"input-field-error-msg\" role=\"alert\" data-design-text-token=\"label-sm\" class=\"font-label text-label-sm text-error\">Format URL harus diawali https://</span>\n      </label>\n    </div>"
+        },
+        {
+          "html": "<div class=\"grid grid-cols-1 md:grid-cols-2 gap-6\">\n      <!-- COMPONENT: input-field-icon -->\n      <label data-component-id=\"input-field-icon\" data-component-type=\"input-field\" data-component-variant=\"with-icon\" class=\"flex flex-col gap-1.5\">\n        <span data-design-text-token=\"label-md\" class=\"font-label text-label-md text-on-surface\">Cari Posisi Magang</span>\n        <div class=\"relative flex items-center\">\n          <span class=\"material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none\" aria-hidden=\"true\">search</span>\n          <input\n            type=\"search\"\n            placeholder=\"Ketik judul posisi atau kata kunci...\"\n            class=\"w-full rounded-lg border border-outline-variant bg-surface pl-10 pr-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-colors duration-state-change\"\n          >\n        </div>\n      </label>\n    </div>",
+          "name": "With Icon (Pencarian &amp; Email)"
+        }
+      ],
+      "category": "Forms"
+    }
+  ],
+  "isGeneratingComponents": false,
+  "version": 1,
+  "identity": {
+    "description": "Design system ini dirancang untuk **Portal Institusi Politeknik** yang mencakup halaman publik bagi calon mahasiswa, mahasiswa, dan mitra industri, serta portal admin untuk pengelolaan konten dan modul magang. Gaya visualnya mengusung pendekatan **Corporate / Modern** yang bersih, terpercaya, dan informatif—mengutamakan keterbacaan tinggi, hierarki informasi yang jelas, serta ruang putih yang lega tanpa elemen dekoratif berlebihan.\n\n- **Target Pengguna:** Pengunjung publik (calon mahasiswa, orang tua, mitra industri, masyarakat umum) serta pengelola internal (Admin dan Editor).\n- **Bahasa Visual:** Formal namun ramah, terstruktur dengan grid rapi, permukaan putih bersih di atas latar hangat `#FAFAF9`, serta identitas institusi Deep Maroon yang dipertegas oleh aksen Muted Gold.",
+    "statement": "Sistem desain institusi pendidikan tinggi vokasi yang modern, profesional, dan terstruktur dengan identitas Deep Maroon dan Muted Gold.",
+    "voice": "- **Nada Bahasa:** Bahasa Indonesia baku yang profesional, informatif, dan lugas. Menghindari kata-kata promosi berlebihan.\n- **Kapitalisasi:** Title Case untuk judul halaman, nama menu navigasi, dan tombol aksi utama; Sentence case untuk deskripsi, paragraf, dan pesan status.\n- **Label Aksi:** Menggunakan frasa kerja yang jelas (*\"Lihat Lowongan Magang\"*, *\"Lihat Detail Mitra\"*, *\"Simpan Perubahan\"*).\n- **Format Data:** Tanggal menggunakan format Indonesia yang konsisten (misal `15 Jan 2027`), kuota menggunakan format `N Kuota` atau `N Peserta`, dan data mitra menggunakan nama perusahaan ilustratif tanpa klaim kerja sama resmi.",
+    "name": "Portal Institusi Politeknik — Design System"
+  }
+}

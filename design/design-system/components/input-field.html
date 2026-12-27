@@ -1,0 +1,41 @@
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: input-field-text -->
+      <label data-component-id="input-field-text" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Nama Perusahaan</span>
+        <input
+          type="text"
+          placeholder="Contoh: PT Karya Manufaktur Indonesia"
+          aria-describedby="input-field-text-1-hint"
+          class="w-full rounded-lg border border-outline-variant bg-surface px-3.5 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-colors duration-state-change"
+        >
+        <span id="input-field-text-1-hint" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Masukkan nama resmi perusahaan mitra.</span>
+      </label>
+
+      <!-- COMPONENT: input-field-error -->
+      <label data-component-id="input-field-error" data-component-type="input-field" data-component-variant="text" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Alamat Website</span>
+        <input
+          type="url"
+          value="htp://tidak-valid"
+          aria-invalid="true"
+          aria-describedby="input-field-error-msg"
+          class="w-full rounded-lg border border-error bg-surface px-3.5 py-2.5 text-body-md text-on-surface focus:border-error focus:ring-2 focus:ring-error/20 focus:outline-none"
+        >
+        <span id="input-field-error-msg" role="alert" data-design-text-token="label-sm" class="font-label text-label-sm text-error">Format URL harus diawali https://</span>
+      </label>
+    </div>
+
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      <!-- COMPONENT: input-field-icon -->
+      <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="flex flex-col gap-1.5">
+        <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Cari Posisi Magang</span>
+        <div class="relative flex items-center">
+          <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">search</span>
+          <input
+            type="search"
+            placeholder="Ketik judul posisi atau kata kunci..."
+            class="w-full rounded-lg border border-outline-variant bg-surface pl-10 pr-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none transition-colors duration-state-change"
+          >
+        </div>
+      </label>
+    </div>

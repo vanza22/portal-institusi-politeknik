@@ -1,0 +1,278 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Detail Lowongan Magang — Portal Institusi Politeknik</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2627dfb0cf762025===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7F1D1D',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#65080D',
+        'primary-container': '#FFEDEB',
+        'on-primary-container': '#65080D',
+        'secondary': '#CA8A04',
+        'on-secondary': '#1C1917',
+        'secondary-hover': '#A16D00',
+        'secondary-container': '#FFEEDB',
+        'on-secondary-container': '#442C00',
+        'background': '#FAFAF9',
+        'on-background': '#1C1917',
+        'surface': '#FFFFFF',
+        'on-surface': '#1C1917',
+        'surface-container-low': '#FAFAF9',
+        'surface-container': '#F5F5F4',
+        'on-surface-variant': '#57534E',
+        'outline': '#E7E5E4',
+        'outline-variant': '#D6D3D1',
+        'status-open': '#15803D',
+        'on-status-open': '#FFFFFF',
+        'status-open-container': '#DCFCE7',
+        'on-status-open-container': '#003916',
+        'status-closed': '#6B7280',
+        'on-status-closed': '#FFFFFF',
+        'status-closed-container': '#F3F4F6',
+        'on-status-closed-container': '#2A313D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col">
+
+  <!-- Shared Navbar -->
+  <header class="sticky top-0 z-40 bg-primary text-on-primary shadow-sm border-b border-primary-hover">
+    <div class="max-w-[1280px] mx-auto px-4 md:px-6 h-16 flex items-center justify-between gap-4">
+      <a href="#" class="flex items-center gap-3 shrink-0">
+        <div class="w-9 h-9 rounded-lg bg-secondary text-on-secondary flex items-center justify-center font-display font-bold text-title-sm">PN</div>
+        <div class="flex flex-col">
+          <span class="font-title text-title-sm leading-tight text-on-primary">Politeknik Nusantara</span>
+          <span class="font-label text-label-sm text-primary-container leading-tight">Pendidikan Vokasi Terapan</span>
+        </div>
+      </a>
+      <nav aria-label="Navigasi Utama" class="hidden lg:flex items-center gap-6">
+        <a href="#" class="font-label text-label-lg text-on-primary hover:text-secondary">Profil</a>
+        <a href="#" class="font-label text-label-lg text-on-primary hover:text-secondary">Program Studi</a>
+        <a href="#" class="font-label text-label-lg text-on-primary hover:text-secondary">Berita</a>
+        <a href="#" class="font-label text-label-lg text-on-primary border-b-2 border-secondary py-1">Mitra &amp; Magang</a>
+        <a href="#" class="font-label text-label-lg text-on-primary hover:text-secondary">Fasilitas</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#" class="hidden sm:inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-secondary text-on-secondary hover:bg-secondary-hover transition-colors duration-state-change shadow-sm font-label text-label-lg">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+          <span>Login Admin</span>
+        </a>
+        <button id="mobileMenuBtn" type="button" aria-label="Buka menu navigasi" aria-expanded="false" class="lg:hidden inline-flex items-center justify-center w-10 h-10 rounded-lg bg-primary-hover text-on-primary cursor-pointer">
+          <span class="material-symbols-outlined text-[24px]">menu</span>
+        </button>
+      </div>
+    </div>
+    <nav id="mobileNavDrawer" hidden aria-label="Navigasi Mobile" class="lg:hidden bg-primary border-t border-primary-hover px-4 py-4 flex flex-col gap-2">
+      <a href="#" class="px-3 py-2 rounded-lg font-label text-label-lg text-on-primary hover:bg-primary-hover">Profil</a>
+      <a href="#" class="px-3 py-2 rounded-lg font-label text-label-lg text-on-primary hover:bg-primary-hover">Program Studi</a>
+      <a href="#" class="px-3 py-2 rounded-lg font-label text-label-lg text-on-primary hover:bg-primary-hover">Berita</a>
+      <a href="#" class="px-3 py-2 rounded-lg font-label text-label-lg text-on-primary bg-primary-hover border-l-4 border-secondary">Mitra &amp; Magang</a>
+      <a href="#" class="px-3 py-2 rounded-lg font-label text-label-lg text-on-primary hover:bg-primary-hover">Fasilitas</a>
+      <a href="#" class="mt-2 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-secondary text-on-secondary font-label text-label-lg">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">admin_panel_settings</span>
+        <span>Login Admin</span>
+      </a>
+    </nav>
+  </header>
+
+  <main class="flex-1 max-w-[1280px] w-full mx-auto px-4 md:px-6 py-8 md:py-12 flex flex-col gap-8">
+    <!-- Breadcrumb -->
+    <nav aria-label="Breadcrumb" class="flex items-center gap-2 text-body-md text-on-surface-variant flex-wrap">
+      <a href="#" class="hover:text-primary">Beranda</a>
+      <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+      <a href="#" class="hover:text-primary">Lowongan Magang</a>
+      <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+      <span class="text-on-surface font-medium">Junior Backend Developer Intern</span>
+    </nav>
+
+    <!-- Header Lowongan -->
+    <section class="bg-surface border border-outline rounded-xl p-6 md:p-8 shadow-sm flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+      <div class="flex items-center gap-5">
+        <div class="w-16 h-16 rounded-xl bg-primary-container text-on-primary-container flex items-center justify-center font-display font-bold text-headline-md shrink-0">NT</div>
+        <div class="flex flex-col gap-2">
+          <div class="flex flex-wrap items-center gap-3">
+            <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Junior Backend Developer Intern</h1>
+            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-status-open-container text-on-status-open-container font-label text-label-sm">
+              <span class="w-1.5 h-1.5 rounded-full bg-status-open" aria-hidden="true"></span>
+              Buka
+            </span>
+          </div>
+          <p class="font-body text-body-lg text-on-surface-variant">PT Nusantara Teknologi Rekayasa</p>
+        </div>
+      </div>
+      <a href="#" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-lg border border-outline-variant bg-surface text-on-surface hover:bg-surface-container font-label text-label-lg shrink-0">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span>Kembali ke Lowongan</span>
+      </a>
+    </section>
+
+    <!-- Layout Utama + Area Informasi Pendukung -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Deskripsi & Persyaratan (Tanpa fitur lamaran online) -->
+      <article class="lg:col-span-8 bg-surface border border-outline rounded-xl p-6 md:p-8 shadow-sm flex flex-col gap-8">
+        <section class="flex flex-col gap-3">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Deskripsi Pekerjaan</h2>
+          <p class="font-body text-body-lg text-on-surface-variant max-w-prose">
+            Peserta magang akan bergabung dengan tim rekayasa platform untuk membantu pengembangan layanan API RESTful, perancangan skema basis data relasional, serta penulisan pengujian otomatis pada aplikasi web skala enterprise.
+          </p>
+        </section>
+
+        <section class="flex flex-col gap-3 pt-6 border-t border-outline">
+          <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Persyaratan</h2>
+          <ul class="list-disc pl-5 flex flex-col gap-2.5 font-body text-body-lg text-on-surface-variant max-w-prose">
+            <li>Mahasiswa aktif semester VI atau VIII Program Studi D4 Teknik Informatika atau bidang terkait.</li>
+            <li>Memahami dasar pemrograman PHP (Laravel) atau Node.js serta konsep arsitektur MVC.</li>
+            <li>Menguasai dasar query SQL (PostgreSQL atau MySQL) dan manajemen versi Git.</li>
+            <li>Mampu berkomunikasi dengan baik dan bekerja secara kolaboratif dalam tim.</li>
+          </ul>
+        </section>
+      </article>
+
+      <!-- Informasi Pendukung -->
+      <aside class="lg:col-span-4 flex flex-col gap-6">
+        <div class="bg-surface border border-outline rounded-xl p-6 shadow-sm flex flex-col gap-5">
+          <h2 data-design-text-token="title-md" class="font-title text-title-md text-on-surface border-b border-outline pb-3">Ringkasan Lowongan</h2>
+          <dl class="flex flex-col gap-4">
+            <div class="flex flex-col gap-1">
+              <dt class="font-label text-label-sm text-on-surface-variant">Lokasi Penempatan</dt>
+              <dd class="font-body text-body-md text-on-surface font-medium">Kota Bandung, Jawa Barat</dd>
+            </div>
+            <div class="flex flex-col gap-1">
+              <dt class="font-label text-label-sm text-on-surface-variant">Kuota Penerimaan</dt>
+              <dd class="font-body text-body-md text-on-surface font-medium tabular-nums">6 Mahasiswa</dd>
+            </div>
+            <div class="flex flex-col gap-1">
+              <dt class="font-label text-label-sm text-on-surface-variant">Tanggal Pembukaan</dt>
+              <dd class="font-body text-body-md text-on-surface tabular-nums">05 Januari 2027</dd>
+            </div>
+            <div class="flex flex-col gap-1">
+              <dt class="font-label text-label-sm text-on-surface-variant">Tanggal Penutupan</dt>
+              <dd class="font-body text-body-md text-on-surface tabular-nums">28 Februari 2027</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="bg-surface border border-outline rounded-xl p-6 shadow-sm flex flex-col gap-3">
+          <h3 data-design-text-token="title-sm" class="font-title text-title-sm text-on-surface">Tentang Perusahaan Mitra</h3>
+          <p class="font-body text-body-md text-on-surface-variant">PT Nusantara Teknologi Rekayasa — Teknologi Informasi</p>
+          <a href="#" class="inline-flex items-center gap-1.5 font-label text-label-lg text-primary hover:underline">
+            <span>Lihat Profil Mitra</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <!-- Shared Footer -->
+  <footer class="bg-primary text-on-primary border-t border-primary-hover mt-auto">
+    <div class="max-w-[1280px] mx-auto px-4 md:px-6 py-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="md:col-span-2 flex flex-col gap-3">
+        <span class="font-title text-title-md">Politeknik Nusantara</span>
+        <p class="font-body text-body-md text-primary-container">Jl. Pendidikan Vokasi No. 45, Coblong, Kota Bandung, Jawa Barat 40123.</p>
+      </div>
+      <div class="flex flex-col gap-2 text-primary-container text-body-md">
+        <span class="font-title text-title-sm text-on-primary">Navigasi</span>
+        <a href="#" class="hover:text-secondary">Profil &amp; Visi Misi</a>
+        <a href="#" class="hover:text-secondary">Mitra Industri</a>
+        <a href="#" class="hover:text-secondary">Lowongan Magang</a>
+      </div>
+      <div class="flex flex-col gap-2 text-primary-container text-body-md">
+        <span class="font-title text-title-sm text-on-primary">Kontak</span>
+        <span>(022) 720-4510</span>
+        <span>humas@poltek-nusantara.ac.id</span>
+      </div>
+    </div>
+  </footer>
+  <script>
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileNavDrawer = document.getElementById('mobileNavDrawer');
+    if (mobileMenuBtn && mobileNavDrawer) {
+      mobileMenuBtn.addEventListener('click', () => {
+        const isHidden = mobileNavDrawer.hasAttribute('hidden');
+        if (isHidden) {
+          mobileNavDrawer.removeAttribute('hidden');
+          mobileMenuBtn.setAttribute('aria-expanded', 'true');
+        } else {
+          mobileNavDrawer.setAttribute('hidden', '');
+          mobileMenuBtn.setAttribute('aria-expanded', 'false');
+        }
+      });
+    }
+  </script>
+
+
+</body></html>

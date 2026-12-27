@@ -1,0 +1,187 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Admin — Portal Institusi Politeknik</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="2627dfb0cf762025===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#7F1D1D',
+        'on-primary': '#FFFFFF',
+        'primary-hover': '#65080D',
+        'primary-container': '#FFEDEB',
+        'on-primary-container': '#65080D',
+        'secondary': '#CA8A04',
+        'on-secondary': '#1C1917',
+        'secondary-hover': '#A16D00',
+        'secondary-container': '#FFEEDB',
+        'on-secondary-container': '#442C00',
+        'background': '#FAFAF9',
+        'on-background': '#1C1917',
+        'surface': '#FFFFFF',
+        'on-surface': '#1C1917',
+        'surface-container-low': '#FAFAF9',
+        'surface-container': '#F5F5F4',
+        'on-surface-variant': '#57534E',
+        'outline': '#E7E5E4',
+        'outline-variant': '#D6D3D1',
+        'status-open': '#15803D',
+        'on-status-open': '#FFFFFF',
+        'status-open-container': '#DCFCE7',
+        'on-status-open-container': '#003916',
+        'status-closed': '#6B7280',
+        'on-status-closed': '#FFFFFF',
+        'status-closed-container': '#F3F4F6',
+        'on-status-closed-container': '#2A313D',
+        'error': '#B91C1C',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFEDEA',
+        'on-error-container': '#690005',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'lg': '8px',
+        'xl': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'section-mobile': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'headline': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'title': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'body': ['"Plus Jakarta Sans"', 'sans-serif'],
+        'label': ['"Plus Jakarta Sans"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['26px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['22px', { lineHeight: '30px', fontWeight: '600' }],
+        'title-md': ['18px', { lineHeight: '26px', fontWeight: '600' }],
+        'title-sm': ['16px', { lineHeight: '24px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', fontWeight: '600' }],
+        'label-md': ['13px', { lineHeight: '18px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '220ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col justify-center items-center px-4 py-12">
+
+  <main class="w-full max-w-md flex flex-col gap-6">
+    <!-- Identitas Institusi -->
+    <div class="flex flex-col items-center text-center gap-3">
+      <div class="w-14 h-14 rounded-xl bg-primary text-on-primary flex items-center justify-center font-display font-bold text-headline-md shadow-sm border-2 border-secondary">
+        PN
+      </div>
+      <div class="flex flex-col gap-1">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Portal Institusi Politeknik Nusantara</span>
+        <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Sistem Pengelolaan Konten &amp; Modul Industri</span>
+      </div>
+    </div>
+
+    <!-- Kartu Login -->
+    <section class="bg-surface border border-outline rounded-xl p-6 md:p-8 shadow-sm flex flex-col gap-6">
+      <div class="flex flex-col gap-1 border-b border-outline pb-4">
+        <h1 data-design-text-token="headline-md" class="font-headline text-headline-md text-on-surface">Login Admin</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Masuk menggunakan akun pengelola (Admin atau Editor) yang terdaftar.</p>
+      </div>
+
+      <!-- Pesan Validasi / Kesalahan Login -->
+      <div id="loginError" hidden role="alert" class="rounded-lg bg-error-container border border-error/30 px-4 py-3 flex items-start gap-2.5 text-on-error-container">
+        <span class="material-symbols-outlined text-[20px] text-error shrink-0 mt-0.5" aria-hidden="true">error</span>
+        <p class="font-body text-body-md">Email atau kata sandi tidak sesuai. Silakan periksa kembali kredensial Anda.</p>
+      </div>
+
+      <form id="loginForm" class="flex flex-col gap-5" novalidate>
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Email</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">mail</span>
+            <input type="email" required placeholder="admin@poltek-nusantara.ac.id" class="w-full rounded-lg border border-outline-variant bg-surface pl-10 pr-4 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+          </div>
+        </label>
+
+        <label class="flex flex-col gap-1.5">
+          <span data-design-text-token="label-md" class="font-label text-label-md text-on-surface">Password</span>
+          <div class="relative flex items-center">
+            <span class="material-symbols-outlined text-[20px] text-on-surface-variant absolute left-3.5 pointer-events-none" aria-hidden="true">lock</span>
+            <input id="passwordInput" type="password" required placeholder="Masukkan password" class="w-full rounded-lg border border-outline-variant bg-surface pl-10 pr-11 py-2.5 text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-2 focus:ring-primary/20 focus:outline-none">
+            <button id="togglePwd" type="button" aria-label="Tampilkan atau sembunyikan password" class="absolute right-2.5 w-8 h-8 rounded-lg flex items-center justify-center text-on-surface-variant hover:text-on-surface cursor-pointer">
+              <span id="toggleIcon" class="material-symbols-outlined text-[20px]">visibility</span>
+            </button>
+          </div>
+        </label>
+
+        <button type="submit" class="w-full inline-flex items-center justify-center gap-2 px-5 py-3 rounded-lg bg-primary text-on-primary hover:bg-primary-hover font-label text-label-lg shadow-sm cursor-pointer">
+          <span>Login</span>
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">login</span>
+        </button>
+      </form>
+    </section>
+
+    <div class="text-center">
+      <a href="#" class="inline-flex items-center gap-1.5 font-label text-label-md text-on-surface-variant hover:text-primary">
+        <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+        <span>Kembali ke Halaman Publik</span>
+      </a>
+    </div>
+  </main>
+
+  <script>
+    const pwd = document.getElementById('passwordInput');
+    const toggleBtn = document.getElementById('togglePwd');
+    const toggleIcon = document.getElementById('toggleIcon');
+    toggleBtn.addEventListener('click', () => {
+      const isPwd = pwd.type === 'password';
+      pwd.type = isPwd ? 'text' : 'password';
+      toggleIcon.textContent = isPwd ? 'visibility_off' : 'visibility';
+    });
+    document.getElementById('loginForm').addEventListener('submit', (e) => {
+      e.preventDefault();
+      document.getElementById('loginError').removeAttribute('hidden');
+    });
+  </script>
+
+
+</body></html>
