@@ -6,6 +6,7 @@ use App\Http\Controllers\Controller;
 use App\Models\Partner;
 use Illuminate\Http\Request;
 use Illuminate\Support\Facades\Storage;
+use Illuminate\Support\Facades\Log;
 use Illuminate\Support\Str;
 use Illuminate\Validation\Rule;
 use RuntimeException;
@@ -46,6 +47,14 @@ class PartnerController extends Controller
         }
 
         if ($request->hasFile('logo')) {
+            Log::info('S3 Runtime Diagnostic - Partner Store', [
+                'key_present' => !empty(config('filesystems.disks.s3.key')),
+                'secret_present' => !empty(config('filesystems.disks.s3.secret')),
+                'region_present' => !empty(config('filesystems.disks.s3.region')),
+                'bucket_present' => !empty(config('filesystems.disks.s3.bucket')),
+                'endpoint_present' => !empty(config('filesystems.disks.s3.endpoint')),
+            ]);
+
             $logoPath = $request->file('logo')->store('partners', 's3');
 
             if (!$logoPath) {
@@ -100,6 +109,14 @@ class PartnerController extends Controller
         $oldLogo = $partner->logo;
 
         if ($request->hasFile('logo')) {
+            Log::info('S3 Runtime Diagnostic - Partner Update', [
+                'key_present' => !empty(config('filesystems.disks.s3.key')),
+                'secret_present' => !empty(config('filesystems.disks.s3.secret')),
+                'region_present' => !empty(config('filesystems.disks.s3.region')),
+                'bucket_present' => !empty(config('filesystems.disks.s3.bucket')),
+                'endpoint_present' => !empty(config('filesystems.disks.s3.endpoint')),
+            ]);
+
             $logoPath = $request->file('logo')->store('partners', 's3');
 
             if (!$logoPath) {
