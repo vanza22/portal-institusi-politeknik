@@ -9,3 +9,4 @@ tests
 .phpunit.cache
 database/*.sqlite
 storage/logs/*
+bootstrap/cache/*.php

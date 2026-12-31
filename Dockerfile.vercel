@@ -41,7 +41,17 @@ RUN mkdir -p \
     storage/framework/views \
     storage/logs \
     bootstrap/cache \
-    && composer dump-autoload --no-dev --classmap-authoritative \
+    && rm -f bootstrap/cache/*.php \
+    && composer dump-autoload --no-dev --classmap-authoritative --no-scripts \
+    && echo "=== CEK COLLISION ===" \
+    && if [ -d vendor/nunomaduro/collision ]; then \
+        echo "Folder Collision ditemukan"; \
+        ls -la vendor/nunomaduro/collision; \
+        grep -n '"name": "nunomaduro/collision"' vendor/composer/installed.json || true; \
+    else \
+        echo "Folder Collision tidak ditemukan"; \
+    fi \
+    && php artisan package:discover --ansi \
     && chown -R www-data:www-data storage bootstrap/cache
 
 

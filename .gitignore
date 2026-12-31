@@ -33,3 +33,6 @@ routes/resources/
 
 # Screenshot yang berpotensi menampilkan kredensial
 dokumentasi/SS-06-API key.png
+.vercel
+.env*
+!.env.example
